@@ -1,5 +1,5 @@
 {% set name = "gladier" %}
-{% set version = "0.11.1" %}
+{% set version = "0.11.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/gladier-{{ version }}.tar.gz
-    sha256: 777b87ec3034f08ea9d74f9752553a6838cd62f676378d1aa61bec638975453f
+    sha256: 3878b2f43105a13e1b2b904967e20aec239025826e870205ffabc40d3399e72b
 
 build:
   noarch: python
